@@ -1,7 +1,7 @@
-<div align="center">
+<!-- <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Tushar Kumar&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Building things which helps me and peoples&descAlignY=55" width="100%"/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Tushar Kumar+👋;Frontend Developer;Building things which helps me and peoples" alt="Typing SVG"/>
-</div>
+</div> -->
 
 ## ⌨️ About Me
 
@@ -62,8 +62,8 @@
 
 ## 🚀 Featured Projects
 
-- **[stylish-task-manager](https://github.com/Tushar-rajjj/stylish-task-manager)** — this is a simple project created by me to check my ability
-- **[yt-video-downloader](https://github.com/Tushar-rajjj/yt-video-downloader)** — This is a site created by tushar-rajj to download youtube vide by video links. This is very simple type of site
+- **[Mac-OS](https://github.com/Tushar-rajjj/Mac-OS)** — This is a portfolio prototype of MacOS
+- **[Gridder](https://github.com/Tushar-rajjj/Gridder)** — Gridder is an webApp where user can upload an image or paste an image URL and convert it into a customizable grid and black & white reference, making drawing accurate and easy.
 
 ## 🛠️ Skills
 
